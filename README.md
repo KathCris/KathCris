@@ -20,11 +20,11 @@
 
 ### Front-End
 
-<p><img src="[https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,vue,nuxt,tailwind](https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,vue,nuxt,tailwind)" alt="Front-End Technologies" /></p>
+![Front-End Technologies](https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,vue,nuxt,tailwind&perline=5)
 
 ### State Management & Component Architecture
 
-<p><img src="[https://skillicons.dev/icons?i=redux](https://skillicons.dev/icons?i=redux)" alt="Redux" /> </p>
+![Redux](https://skillicons.dev/icons?i=redux)
 
 **Pinia | Zustand | Design Systems | Storybook | Atomic Design**
 
@@ -34,12 +34,11 @@
 
 ### Back-End & Data
 
-<p><img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,php,laravel](https://skillicons.dev/icons?i=nodejs,express,mongodb,php,laravel)" alt="Back-End Technologies" /></p>
+![Back-End Technologies](https://skillicons.dev/icons?i=nodejs,express,mongodb,php,laravel&perline=5)
 
 ### Analytics, UX & Product
 
 **PostHog | Power BI | Grafana | UX Design | UI Design | User Journeys | Usability Testing**
-
 ---
 
 ## 🌱 Currently
