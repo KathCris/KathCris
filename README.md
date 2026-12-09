@@ -15,30 +15,29 @@
 - Always learning, exploring new technologies, and deepening my knowledge of Software Engineering.
 
 ---
-
 ## 🛠️ Technologies & Tools
 
 ### Front-End
+![Front-End](https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,vue,nuxt,tailwind&perline=15)
 
-![Front-End Technologies](https://skillicons.dev/icons?i=html,css,sass,js,ts,react,nextjs,vue,nuxt,tailwind&perline=5)
+### State Management & Architecture
+![State Management](https://skillicons.dev/icons?i=redux,pinia&perline=15)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logoColor=white)
+![Storybook](https://skillicons.dev/icons?i=storybook)
+![Design Systems & Atomic Design](https://img.shields.io/badge/Design%20Systems%20%26%20Atomic%20Design-6C63FF?style=for-the-badge)
 
-### State Management & Component Architecture
-
-![Redux](https://skillicons.dev/icons?i=redux)
-
-**Pinia | Zustand | Design Systems | Storybook | Atomic Design**
-
-### Testing & Quality
-
-**Jest | Cypress | Unit Testing**
+### Testing
+![Testing](https://skillicons.dev/icons?i=jest,cypress&perline=15)
+![Unit Testing](https://img.shields.io/badge/Unit%20Testing-25A162?style=for-the-badge)
 
 ### Back-End & Data
-
-![Back-End Technologies](https://skillicons.dev/icons?i=nodejs,express,mongodb,php,laravel&perline=5)
+![Back-End](https://skillicons.dev/icons?i=nodejs,express,mongodb,php,laravel&perline=15)
 
 ### Analytics, UX & Product
+![Analytics & UX](https://skillicons.dev/icons?i=posthog,powerbi,grafana&perline=15)
+![UX & UI Design](https://img.shields.io/badge/UX%20%26%20UI%20Design-8A2BE2?style=for-the-badge)
+![User Journeys & Usability Testing](https://img.shields.io/badge/User%20Journeys%20%26%20Usability%20Testing-2E8B57?style=for-the-badge)
 
-**PostHog | Power BI | Grafana | UX Design | UI Design | User Journeys | Usability Testing**
 ---
 
 ## 🌱 Currently
