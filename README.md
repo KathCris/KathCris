@@ -1,7 +1,7 @@
 # 🌿✨ Hi, I'm Kathleen!
 
 <p align="center">
-&#x20; <img src="[https://www.icegif.com/wp-content/uploads/2022/06/icegif-481.gif](https://www.icegif.com/wp-content/uploads/2022/06/icegif-481.gif)" width="600">
+<img src="[https://www.icegif.com/wp-content/uploads/2022/06/icegif-481.gif](https://www.icegif.com/wp-content/uploads/2022/06/icegif-481.gif)" width="600">
 </p>
 
 ---
